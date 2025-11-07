@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-color: #121212;
+    --input-bg-color: #333333;
+    --input-border-color: #555555;
+    --emoji-item-border-color: #444444;
+    --emoji-item-hover-bg-color: #555555;
+    --text-color: white;
+    --notification-bg-color: #0a003b;
+
+}
+
+.light-theme {
+    --bg-color: white;
+    --input-bg-color: #f2f2f2;
+    --input-border-color: #dcdcdc;
+    --emoji-item-border-color: #dcdcdc;
+    --emoji-item-hover-bg-color: #dcdcdc;
+    --text-color: black;
+    --notification-bg-color: #0a003b;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+
+}
